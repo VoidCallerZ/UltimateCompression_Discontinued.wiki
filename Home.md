@@ -10,8 +10,8 @@ Ultimate Compression is a mod created by VoidCallerZ. The main purpose of this m
 ***
 
 ### Table of Contents
-* Introduction
-* Items
-* Crafting Recipes
+* [Introduction](https://github.com/VoidCallerZ/UltimateCompression/wiki/Introduction)
+* [Items](wiki/Items)
+* [Crafting Recipes](https://github.com/VoidCallerZ/UltimateCompression/wiki/Items)
 * Changelogs
 * Future Plans

@@ -57,3 +57,14 @@ At this moment the included blocks into this mod are:
 * Compressed Raw Porkchop
 * Compressed Raw Rabbit
 * Compressed Raw Salmon
+
+## Tools
+* Compressed Wooden Tools
+* Compressed Iron Tools
+* Compressed Golden Tools
+* Compressed Diamond Tools
+
+## Armor
+* Compressed Iron Armor
+* Compressed Golden Armor
+* Compressed Diamond Armor

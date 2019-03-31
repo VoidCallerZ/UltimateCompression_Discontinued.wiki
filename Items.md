@@ -1,4 +1,4 @@
-### Which items are in Ultimate Compression?
+# Which items are in Ultimate Compression?
 
 At this moment the included blocks into this mod are:
 
@@ -16,4 +16,44 @@ At this moment the included blocks into this mod are:
 * (Double) Compressed Darkoak Log/Plank
 
 ## Misc
-* Compressed Obsidian
+* (Double) Compressed Obsidian
+
+## Food
+### Normal
+* Compressed Apple
+* Compressed Baked Potato
+* Compressed Beetroot Soup
+* Compressed Beetroot
+* Compressed Bread
+* Compressed Carrot
+* Compressed Clownfish
+* Compressed Cookie
+* Compressed Golden Apple
+* Compressed Golden Carrot
+* Compressed Melon Slice
+* Compressed Mushroom Stew
+* Compressed Poisonous Potato
+* Compressed Potato
+* Compressed Pufferfish
+* Compressed Pumpkin Pie
+* Compressed Rabbit Stew
+* Compressed Rotten Flesh
+* Compressed Spider Eye
+
+# Cooked
+* Compressed Cooked Chicken
+* Compressed Cooked Cod
+* Compressed Cooked Mutton
+* Compressed Cooked Porkchop
+* Compressed Cooked Rabbit
+* Compressed Cooked Salmon
+* Compressed Steak
+
+# Raw
+* Compressed Raw Beef
+* Compressed Raw Chicken
+* Compressed Raw Cod
+* Compressed Raw Mutton
+* Compressed Raw Porkchop
+* Compressed Raw Rabbit
+* Compressed Raw Salmon

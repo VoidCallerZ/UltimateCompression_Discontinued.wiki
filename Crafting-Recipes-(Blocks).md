@@ -15,3 +15,17 @@
 ![Screenshot_5](https://user-images.githubusercontent.com/33451969/55292174-8c6cc480-53e7-11e9-90d3-e1a3a81204ec.png)
 
 # Double Compressed Blocks
+### 9x Compressed Iron Block -> Double Compressed Iron Block
+![Screenshot_1](https://user-images.githubusercontent.com/33451969/55314352-3ee56b80-546a-11e9-8059-1b8ae6bf617f.png)
+
+### 9x Compressed Gold Block -> Double Compressed Gold Block
+![Screenshot_2](https://user-images.githubusercontent.com/33451969/55314443-6fc5a080-546a-11e9-977f-60398380a33c.png)
+
+### 9x Compressed Diamond Block -> Double Compressed Diamond Block
+![Screenshot_3](https://user-images.githubusercontent.com/33451969/55314453-75bb8180-546a-11e9-8858-dd7d33d56afc.png)
+
+### 9x Compressed Log Block -> Double Compressed Log Block
+![Screenshot_4](https://user-images.githubusercontent.com/33451969/55314628-d945af00-546a-11e9-8231-b060ea008f76.png)
+
+### 9x Compressed Planks Block -> Double Compressed Planks Block
+![Screenshot_5](https://user-images.githubusercontent.com/33451969/55314645-df3b9000-546a-11e9-8deb-0c2d80ca0def.png)

@@ -1,4 +1,5 @@
 # Currently Available Crafting Recipes
 
 ***
-### [Blocks](https://github.com/VoidCallerZ/UltimateCompression/wiki/Crafting-Recipes-(Blocks))
+### [Blocks](wiki/Crafting-Recipes-(Blocks))
+### [Tools](wiki/Crafting-Recipes-(Tools))

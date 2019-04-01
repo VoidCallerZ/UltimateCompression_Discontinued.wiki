@@ -39,24 +39,33 @@
 ## Compressed Diamond Tools
 
 ### 1 Sticks + 2 Compressed Diamond Blocks -> Compressed Diamond Sword
+![Screenshot_1](https://user-images.githubusercontent.com/33451969/55316939-c7b2d600-546f-11e9-8673-895a6636b218.png)
 
 ### 2 Sticks + 3 Compressed Diamond Blocks -> Compressed Diamond Pickaxe
+![Screenshot_2](https://user-images.githubusercontent.com/33451969/55316940-c84b6c80-546f-11e9-9074-9023437c1db6.png)
 
 ### 2 Sticks + 3 Compressed Diamond Blocks -> Compressed Diamond Axe
 
 ### 2 Sticks + 2 Compressed Diamond Blocks -> Compressed Diamond Hoe
+![Screenshot_3](https://user-images.githubusercontent.com/33451969/55316942-c84b6c80-546f-11e9-8c5a-9c60d650666c.png)
 
 ### 2 Sticks + 1 Compressed Diamond Block -> Compressed Diamond Shovel
+![Screenshot_4](https://user-images.githubusercontent.com/33451969/55316943-c84b6c80-546f-11e9-9309-2a6447063851.png)
 
 
 ## Compressed Wooden Tools
 
 ### 1 Sticks + 2 Compressed Planks Blocks -> Compressed Wooden Sword
+![Screenshot_5](https://user-images.githubusercontent.com/33451969/55317175-4740a500-5470-11e9-9672-cf6665710040.png)
 
 ### 2 Sticks + 3 Compressed Planks Blocks -> Compressed Wooden Pickaxe
+![Screenshot_6](https://user-images.githubusercontent.com/33451969/55317176-4740a500-5470-11e9-8e5c-6d0a6ac55a68.png)
 
 ### 2 Sticks + 3 Compressed Planks Blocks -> Compressed Wooden Axe
+![Screenshot_7](https://user-images.githubusercontent.com/33451969/55317178-47d93b80-5470-11e9-9d16-12b5c260cf1b.png)
 
 ### 2 Sticks + 2 Compressed Planks Blocks -> Compressed Wooden Hoe
+![Screenshot_8](https://user-images.githubusercontent.com/33451969/55317179-47d93b80-5470-11e9-932b-b530a5ceec52.png)
 
 ### 2 Sticks + 1 Compressed Planks Block -> Compressed Wooden Shovel
+![Screenshot_9](https://user-images.githubusercontent.com/33451969/55317180-47d93b80-5470-11e9-8e06-009bb548028d.png)

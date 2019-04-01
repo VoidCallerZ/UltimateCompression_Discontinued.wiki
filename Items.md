@@ -40,7 +40,7 @@ At this moment the included blocks into this mod are:
 * Compressed Rotten Flesh
 * Compressed Spider Eye
 
-# Cooked
+### Cooked
 * Compressed Cooked Chicken
 * Compressed Cooked Cod
 * Compressed Cooked Mutton
@@ -49,7 +49,7 @@ At this moment the included blocks into this mod are:
 * Compressed Cooked Salmon
 * Compressed Steak
 
-# Raw
+### Raw
 * Compressed Raw Beef
 * Compressed Raw Chicken
 * Compressed Raw Cod
@@ -58,13 +58,13 @@ At this moment the included blocks into this mod are:
 * Compressed Raw Rabbit
 * Compressed Raw Salmon
 
-## Tools
+### Tools
 * Compressed Wooden Tools
 * Compressed Iron Tools
 * Compressed Golden Tools
 * Compressed Diamond Tools
 
-## Armor
+### Armor
 * Compressed Iron Armor
 * Compressed Golden Armor
 * Compressed Diamond Armor

@@ -12,6 +12,6 @@ Ultimate Compression is a mod created by VoidCallerZ. The main purpose of this m
 ### Table of Contents
 * [Introduction](wiki/Introduction)
 * [Items](wiki/Items)
-* [Crafting Recipes](wiki/Crafting_Recipes)
+* [Crafting Recipes](wiki/Crafting-Recipes)
 * Changelogs
 * Future Plans

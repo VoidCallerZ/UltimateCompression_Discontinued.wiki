@@ -8,6 +8,12 @@
 ### 9x Diamond Block -> Compressed Diamond Block
 ![Screenshot_3](https://user-images.githubusercontent.com/33451969/55292133-3435c280-53e7-11e9-9a28-4d3ea775cf5d.png)
 
+### 9x Emerald Block -> Compressed Emerald Block
+![Screenshot_6](https://user-images.githubusercontent.com/33451969/55314840-48bb9e80-546b-11e9-8601-5138a1013a99.png)
+
+### 9x Redstone Block -> Compressed Redstone Block
+![Screenshot_7](https://user-images.githubusercontent.com/33451969/55314916-756fb600-546b-11e9-83f5-b4635a0197d2.png)
+
 ### 9x (Any) Log Block -> Compressed Log Block
 ![Screenshot_4](https://user-images.githubusercontent.com/33451969/55292170-84ad2000-53e7-11e9-957f-38c9fc53b7cd.png)
 
@@ -23,6 +29,13 @@
 
 ### 9x Compressed Diamond Block -> Double Compressed Diamond Block
 ![Screenshot_3](https://user-images.githubusercontent.com/33451969/55314453-75bb8180-546a-11e9-8858-dd7d33d56afc.png)
+
+### 9x Compressed Emerald Block -> Double Compressed Emerald Block
+![Screenshot_8](https://user-images.githubusercontent.com/33451969/55314961-8caea380-546b-11e9-875d-17365417372f.png)
+
+### 9x Compressed Redstone Block -> Double Compressed Redstone Block
+![Screenshot_9](https://user-images.githubusercontent.com/33451969/55314963-8ddfd080-546b-11e9-9eb8-54879310cc58.png)
+
 
 ### 9x Compressed Log Block -> Double Compressed Log Block
 ![Screenshot_4](https://user-images.githubusercontent.com/33451969/55314628-d945af00-546a-11e9-8231-b060ea008f76.png)
